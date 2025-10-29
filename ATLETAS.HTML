@@ -115,7 +115,7 @@
   </div>
 
   <script type="module">
-    import { db } from "./src/js/firebase.js";
+    import { db } from "./firebase.js";
     import { collection, getDocs } from "https://www.gstatic.com/firebasejs/11.9.1/firebase-firestore.js";
 
     const lista = document.getElementById('lista-atletas');
@@ -151,7 +151,7 @@
     carregarAtletas();
 
     
-  import { auth } from './src/js/firebase.js';
+  import { auth } from './firebase.js';
   import { signOut } from 'https://www.gstatic.com/firebasejs/11.9.1/firebase-auth.js';
 
   const btnSair = document.getElementById('btn-sair');
